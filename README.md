@@ -9,7 +9,7 @@ assistente ──MCP (stdio)──> carreira-rag-mcp ──HTTP /ask──> carr
 ## Usar
 Precisa de Node 22 ou superior e do serviço do carreira-rag ligado (`uvicorn rag.api:app`, porta 8000; outra morada em `RAG_URL`).
 
-Instalado a partir do npm (depois de publicado):
+Instalado a partir do [npm](https://www.npmjs.com/package/carreira-rag-mcp):
 
 ```
 npx carreira-rag-mcp pesquisar "Que experiência há com Docker?"
