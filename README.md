@@ -7,12 +7,21 @@ assistente ──MCP (stdio)──> carreira-rag-mcp ──HTTP /ask──> carr
 ```
 
 ## Usar
-Com o serviço do carreira-rag ligado (`uvicorn rag.api:app`, porta 8000; outra morada em `RAG_URL`):
+Precisa de Node 22 ou superior e do serviço do carreira-rag ligado (`uvicorn rag.api:app`, porta 8000; outra morada em `RAG_URL`).
+
+Instalado a partir do npm (depois de publicado):
+
+```
+npx carreira-rag-mcp pesquisar "Que experiência há com Docker?"
+claude mcp add carreira-rag -- npx -y carreira-rag-mcp
+```
+
+A partir do código:
 
 ```
 npm ci
 npm run build
-node dist/src/cli.js pesquisar "Que tecnologias usa o Trataki?"
+node dist/src/cli.js pesquisar "Que experiência há com Docker?"
 claude mcp add carreira-rag -- node /caminho/absoluto/dist/src/cli.js
 ```
 

@@ -1,23 +1,24 @@
 {
   "name": "carreira-rag-mcp",
   "version": "0.1.0",
-  "description": "Servidor MCP e CLI para pesquisar no carreira-rag",
-  "main": "dist/src/server.js",
-  "scripts": {
-    "build": "tsc",
-    "test": "tsc && node --test dist/test/*.test.js"
-  },
-  "license": "UNLICENSED",
+  "description": "MCP server and CLI to search documents indexed by carreira-rag (servidor MCP e CLI de pesquisa).",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "rag",
+    "cli",
+    "typescript"
+  ],
+  "author": "Nuno Cunha",
+  "license": "MIT",
   "type": "module",
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
-    "zod": "^4.6.7"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/groovaloo/carreira-rag-mcp.git"
   },
-  "devDependencies": {
-    "@types/node": "^26.6.11",
-    "typescript": "^7.0.2"
-  },
-  "private": true,
+  "homepage": "https://github.com/groovaloo/carreira-rag-mcp#readme",
+  "bugs": "https://github.com/groovaloo/carreira-rag-mcp/issues",
+  "main": "dist/src/server.js",
   "bin": {
     "carreira-rag-mcp": "dist/src/cli.js"
   },
@@ -26,5 +27,19 @@
   ],
   "engines": {
     "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/test/*.test.js",
+    "prepack": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\" && tsc",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
   }
 }
